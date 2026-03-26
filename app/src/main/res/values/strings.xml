@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Travel Companion</string>
+    <string name="enter_value">Enter value</string>
+    <string name="convert">Convert</string>
+    <string name="result_label">Result:</string>
+
+    <string-array name="units">
+        <item>USD</item>
+        <item>AUD</item>
+        <item>EUR</item>
+        <item>JPY</item>
+        <item>GBP</item>
+        <item>MPG</item>
+        <item>KM/L</item>
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Kelvin</item>
+    </string-array>
+</resources>
